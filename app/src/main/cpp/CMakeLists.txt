@@ -23,4 +23,4 @@ add_library(glfw-android SHARED main.cpp imgui/imgui.cpp imgui/imgui_demo.cpp im
 
 target_include_directories(glfw-android PRIVATE ${ANDROID_NDK}/sources/android/native_app_glue imgui imgui/backends)
 
-target_link_libraries(glfw-android glfw)
+target_link_libraries(glfw-android glfw GLESv3 android log)
